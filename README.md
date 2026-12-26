@@ -3,15 +3,15 @@
 </p>
 
 <p align="center">
-  <a href="https://obliviondh.com"><img src="assets/btn-web.png" height="36" alt="Website"></a>
-  <a href="https://discord.gg/sb5TdP4gqx"><img src="assets/btn-discord.png" height="36" alt="Discord"></a>
-  <a href="https://www.linkedin.com/in/ivanbg2004/"><img src="assets/btn-linkedin.png" height="36" alt="LinkedIn"></a>
-  <a href="https://www.youtube.com/@ivanbg2004"><img src="assets/btn-youtube.png" height="36" alt="YouTube"></a>
-  <a href="https://www.tiktok.com/@ivanbg_2004"><img src="assets/btn-tiktok.png" height="36" alt="TikTok"></a>
-  <a href="https://www.twitch.tv/ibg_2004"><img src="assets/btn-twitch.png" height="36" alt="Twitch"></a>
-  <a href="https://x.com/ivanbg2004"><img src="assets/btn-x.png" height="36" alt="X"></a>
-  <a href="https://www.linkedin.com/newsletters/oblivion-dominio-cibern%C3%A9tico-7405361186059489280/"><img src="assets/btn-newsletter.png" height="36" alt="Newsletter"></a>
-  <a href="https://linktr.ee/ivanbg2004"><img src="assets/btn-links.png" height="36" alt="All links"></a>
+  <a href="https://obliviondh.com"><img src="assets/btn-web.png" width="78" alt="Website"></a>
+  <a href="https://discord.gg/sb5TdP4gqx"><img src="assets/btn-discord.png" width="78" alt="Discord"></a>
+  <a href="https://www.linkedin.com/in/ivanbg2004/"><img src="assets/btn-linkedin.png" width="78" alt="LinkedIn"></a>
+  <a href="https://www.youtube.com/@ivanbg2004"><img src="assets/btn-youtube.png" width="78" alt="YouTube"></a>
+  <a href="https://www.tiktok.com/@ivanbg_2004"><img src="assets/btn-tiktok.png" width="78" alt="TikTok"></a>
+  <a href="https://www.twitch.tv/ibg_2004"><img src="assets/btn-twitch.png" width="78" alt="Twitch"></a>
+  <a href="https://x.com/ivanbg2004"><img src="assets/btn-x.png" width="78" alt="X"></a>
+  <a href="https://www.linkedin.com/newsletters/oblivion-dominio-cibern%C3%A9tico-7405361186059489280/"><img src="assets/btn-newsletter.png" width="78" alt="Newsletter"></a>
+  <a href="https://linktr.ee/ivanbg2004"><img src="assets/btn-links.png" width="78" alt="All links"></a>
 </p>
 
 ## About
@@ -54,10 +54,10 @@ I started building in 2015 and soon moved into offensive security. In 2026 I fou
 ## Toolkit
 
 <p align="center">
-  <img src="assets/tools-security.png" width="410" alt="Offensive security: Burp Suite, Nmap, Metasploit, BloodHound, bloodyAD, ligolo-ng, Aircrack-ng, Scapy, Hack The Box, TryHackMe">
-  <img src="assets/tools-cloud.png" width="410" alt="Systems and cloud: Linux, Ubuntu, Docker, Kubernetes, Proxmox, Cloudflare, Firebase, Tor, Git, GitHub Actions">
-  <img src="assets/tools-code.png" width="410" alt="Code and web: Python, JavaScript, TypeScript, Node.js, React, Angular, Vite, Tailwind CSS, Three.js, Flask">
-  <img src="assets/tools-more.png" width="410" alt="AI, data and creative: Claude, PostgreSQL, Express, Stripe, GitHub, Discord bots, Roblox, Luau, Blender, FFmpeg">
+  <img src="assets/tools-security.png" width="370" alt="Offensive security: Burp Suite, Nmap, Metasploit, BloodHound, bloodyAD, ligolo-ng, Aircrack-ng, Scapy, Hack The Box, TryHackMe">
+  <img src="assets/tools-cloud.png" width="370" alt="Systems and cloud: Linux, Ubuntu, Docker, Kubernetes, Proxmox, Cloudflare, Firebase, Tor, Git, GitHub Actions">
+  <img src="assets/tools-code.png" width="370" alt="Code and web: Python, JavaScript, TypeScript, Node.js, React, Angular, Vite, Tailwind CSS, Three.js, Flask">
+  <img src="assets/tools-more.png" width="370" alt="AI, data and creative: Claude, PostgreSQL, Express, Stripe, GitHub, Discord bots, Roblox, Luau, Blender, FFmpeg">
 </p>
 
 ## Beyond work
@@ -66,7 +66,12 @@ I started building in 2015 and soon moved into offensive security. In 2026 I fou
   <a href="https://sea.obliviondh.com/"><img src="assets/seawolf.png" alt="Project SeaWolf. No land. No limits. Only the sea." width="100%"></a>
 </p>
 
-**Allies:** [One AI](https://oneai.ml/) (co-founder, AI and LLM solutions) · [AerionCloud](https://aerioncloud.com/) (co-founder, EU cloud infrastructure)
+## Allies
+
+<p align="center">
+  <a href="https://oneai.ml/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ally-oneai.png"><img src="assets/ally-oneai.webp" width="49%" alt="One AI: ally, co-founder. AI and LLM solutions"></picture></a>
+  <a href="https://aerioncloud.com/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ally-aerioncloud.png"><img src="assets/ally-aerioncloud.webp" width="49%" alt="AerionCloud: ally, co-founder. EU cloud infrastructure"></picture></a>
+</p>
 
 ---
 
