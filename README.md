@@ -1,79 +1,75 @@
 <p align="center">
-  <img src="assets/banner-1280x400.png" alt="Ivan Barnola Gasch — Founder & CEO of Oblivion" width="100%"/>
+  <a href="https://obliviondh.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.png"><img src="assets/banner.webp" alt="Ivan Barnola Gasch, Founder &amp; CEO of Oblivion" width="100%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://obliviondh.com"><img src="https://img.shields.io/badge/obliviondh.com-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=FFCC00" alt="obliviondh.com"/></a>
-  <a href="https://www.linkedin.com/in/ivanbg2004/"><img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=FFCC00" alt="LinkedIn"/></a>
-  <a href="https://discord.gg/sb5TdP4gqx"><img src="https://img.shields.io/badge/Discord-0A0A0A?style=for-the-badge&logo=discord&logoColor=FFCC00" alt="Discord"/></a>
-  <a href="https://linktr.ee/ivanbg2004"><img src="https://img.shields.io/badge/All_links-FFCC00?style=for-the-badge&logo=linktree&logoColor=0A0A0A" alt="Linktree"/></a>
+  <a href="https://obliviondh.com"><img src="assets/btn-web.png" height="36" alt="Website"></a>
+  <a href="https://discord.gg/sb5TdP4gqx"><img src="assets/btn-discord.png" height="36" alt="Discord"></a>
+  <a href="https://www.linkedin.com/in/ivanbg2004/"><img src="assets/btn-linkedin.png" height="36" alt="LinkedIn"></a>
+  <a href="https://www.youtube.com/@ivanbg2004"><img src="assets/btn-youtube.png" height="36" alt="YouTube"></a>
+  <a href="https://www.tiktok.com/@ivanbg_2004"><img src="assets/btn-tiktok.png" height="36" alt="TikTok"></a>
+  <a href="https://www.twitch.tv/ibg_2004"><img src="assets/btn-twitch.png" height="36" alt="Twitch"></a>
+  <a href="https://x.com/ivanbg2004"><img src="assets/btn-x.png" height="36" alt="X"></a>
+  <a href="https://www.linkedin.com/newsletters/oblivion-dominio-cibern%C3%A9tico-7405361186059489280/"><img src="assets/btn-newsletter.png" height="36" alt="Newsletter"></a>
+  <a href="https://linktr.ee/ivanbg2004"><img src="assets/btn-links.png" height="36" alt="All links"></a>
 </p>
 
 ## About
 
-I started building in 2015 and soon moved into offensive security. In 2026 I founded **Oblivion**, a technology company focused on cybersecurity, cloud infrastructure and artificial intelligence.
+I started building in 2015 and soon moved into offensive security. In 2026 I founded **Oblivion** in Barcelona: several projects under one name, with a single accountable owner from the first message to delivery.
 
-- 🔴 **Penetration testing and Red Team** operations
-- ☁️ **Cloud and Kubernetes security**, Linux hardening
-- 🤖 **Secure AI and LLM** integration and automation
-- 🌐 **Websites and web apps**: design, development, hosting and security
-- 🧩 **Vulnerability and threat analysis** (CVEs, supply chain attacks)
+**What you can ask for today**
+
+- 🔎 **Express Diagnosis**: what an outsider can see of your company, and what to fix first
+- 🌐 **Websites and online stores**, with public prices, through My Business Web
+- ☁️ **Hosting** for websites and applications
+- 🎓 **Cybersecurity workshops** and an online platform, through Oblivion Academy
+
+**In preparation:** penetration testing and Red Team exercises, always with written authorisation. **In development:** Oblivion One, an AI platform for authorised security testing.
 
 **Verified:** Hack The Box Endgames **Hades** and **RPG** · Security Blue Team (Penetration Testing, OSINT) · TCM Security Linux 100 · Kubernetes security training.
 
-## Audience
+## The Oblivion brands
 
 <p align="center">
-  <img src="assets/audience-1280x220.png" alt="25K+ followers across networks: LinkedIn 15.2K, Instagram 6.9K, YouTube 2.2K, TikTok 717" width="100%"/>
+  <a href="https://obliviondh.com/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/card-oblivion.png"><img src="assets/card-oblivion.webp" width="32%" alt="Oblivion: cybersecurity and hosting"></picture></a>
+  <a href="https://mbw.obliviondh.com/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/card-mbw.png"><img src="assets/card-mbw.webp" width="32%" alt="My Business Web: websites for local businesses"></picture></a>
+  <a href="https://academy.obliviondh.com/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/card-academy.png"><img src="assets/card-academy.webp" width="32%" alt="Oblivion Academy: learn security by doing"></picture></a>
+  <a href="https://one.obliviondh.com/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/card-one.png"><img src="assets/card-one.webp" width="32%" alt="Oblivion One: AI security, in development"></picture></a>
+  <a href="https://zhe.obliviondh.com/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/card-zhe.png"><img src="assets/card-zhe.webp" width="32%" alt="Zero Human Error: clothing with your logo"></picture></a>
+  <a href="https://korpi.obliviondh.com/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/card-korpi.png"><img src="assets/card-korpi.webp" width="32%" alt="Korpi: firewood from the Pyrenees"></picture></a>
+</p>
+
+## Join the community
+
+<p align="center">
+  <a href="https://discord.gg/sb5TdP4gqx"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/discord.png"><img src="assets/discord.webp" alt="Join the Oblivion Discord" width="100%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ivanbg2004/">LinkedIn</a> ·
-  <a href="https://www.instagram.com/ivanbg_2004/">Instagram</a> ·
-  <a href="https://www.youtube.com/channel/UCBJhl-WSH4g-df9TGbA4U6Q">YouTube</a> ·
-  <a href="https://www.tiktok.com/@ivanbg_2004">TikTok</a> ·
-  <a href="https://www.linkedin.com/newsletters/oblivion-dominio-cibern%C3%A9tico-7405361186059489280/">Newsletter</a> (2.3K subscribers)
-  <br/><sub>Followers across all my networks, not GitHub alone. Source: Favikon, November 2026.</sub>
+  <img src="assets/audience.png" alt="18.9K followers: LinkedIn 16.0K, YouTube 2.2K, TikTok 714. Newsletter: 2.3K subscribers" width="100%">
+  <br><sub>Followers across my networks, not GitHub alone. December 2026.</sub>
 </p>
-
-## The Oblivion ecosystem
-
-<table>
-  <tr>
-    <td align="center" width="33%"><a href="https://obliviondh.com/"><img src="assets/card-oblivion.png" width="100%" alt="Oblivion"/></a></td>
-    <td align="center" width="33%"><a href="https://one.obliviondh.com/"><img src="assets/card-one.png" width="100%" alt="Oblivion One"/></a></td>
-    <td align="center" width="33%"><a href="https://academy.obliviondh.com/"><img src="assets/card-academy.png" width="100%" alt="Oblivion Academy"/></a></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://mbw.obliviondh.com/"><img src="assets/card-mbw.png" width="100%" alt="My Business Web"/></a></td>
-    <td align="center"><a href="https://sea.obliviondh.com/"><img src="assets/card-sea.png" width="100%" alt="SeaWolf"/></a></td>
-    <td align="center"><a href="https://discord.gg/sb5TdP4gqx"><img src="assets/card-discord.png" width="100%" alt="Join the Oblivion Discord"/></a></td>
-  </tr>
-</table>
-
-**Allies:** [One AI](https://oneai.ml/) (co-founder, AI and LLM solutions) · [AerionCloud](https://aerioncloud.com/) (co-founder, EU cloud infrastructure)
 
 ## Toolkit
 
-<p>
-  <img src="https://img.shields.io/badge/Burp_Suite-0A0A0A?style=flat-square&logo=burpsuite&logoColor=FFCC00"/>
-  <img src="https://img.shields.io/badge/Nmap-0A0A0A?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Metasploit-0A0A0A?style=flat-square&logo=metasploit&logoColor=FFCC00"/>
-  <img src="https://img.shields.io/badge/BloodHound-0A0A0A?style=flat-square"/>
-  <img src="https://img.shields.io/badge/ligolo--ng-0A0A0A?style=flat-square"/>
-  <img src="https://img.shields.io/badge/bloodyAD-0A0A0A?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Linux-0A0A0A?style=flat-square&logo=linux&logoColor=FFCC00"/>
-  <img src="https://img.shields.io/badge/Kubernetes-0A0A0A?style=flat-square&logo=kubernetes&logoColor=FFCC00"/>
-  <img src="https://img.shields.io/badge/Docker-0A0A0A?style=flat-square&logo=docker&logoColor=FFCC00"/>
-  <img src="https://img.shields.io/badge/Python-0A0A0A?style=flat-square&logo=python&logoColor=FFCC00"/>
-  <img src="https://img.shields.io/badge/Node.js-0A0A0A?style=flat-square&logo=nodedotjs&logoColor=FFCC00"/>
-  <img src="https://img.shields.io/badge/React-0A0A0A?style=flat-square&logo=react&logoColor=FFCC00"/>
-  <img src="https://img.shields.io/badge/Angular-0A0A0A?style=flat-square&logo=angular&logoColor=FFCC00"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0A0A0A?style=flat-square&logo=tailwindcss&logoColor=FFCC00"/>
+<p align="center">
+  <img src="assets/tools-security.png" width="410" alt="Offensive security: Burp Suite, Nmap, Metasploit, BloodHound, bloodyAD, ligolo-ng, Aircrack-ng, Scapy, Hack The Box, TryHackMe">
+  <img src="assets/tools-cloud.png" width="410" alt="Systems and cloud: Linux, Ubuntu, Docker, Kubernetes, Proxmox, Cloudflare, Firebase, Tor, Git, GitHub Actions">
+  <img src="assets/tools-code.png" width="410" alt="Code and web: Python, JavaScript, TypeScript, Node.js, React, Angular, Vite, Tailwind CSS, Three.js, Flask">
+  <img src="assets/tools-more.png" width="410" alt="AI, data and creative: Claude, PostgreSQL, Express, Stripe, GitHub, Discord bots, Roblox, Luau, Blender, FFmpeg">
 </p>
+
+## Beyond work
+
+<p align="center">
+  <a href="https://sea.obliviondh.com/"><img src="assets/seawolf.png" alt="Project SeaWolf. No land. No limits. Only the sea." width="100%"></a>
+</p>
+
+**Allies:** [One AI](https://oneai.ml/) (co-founder, AI and LLM solutions) · [AerionCloud](https://aerioncloud.com/) (co-founder, EU cloud infrastructure)
 
 ---
 
 <p align="center">
-  <b>Work with Oblivion</b> → <a href="https://obliviondh.com">obliviondh.com</a> · <b>Join the community</b> → <a href="https://discord.gg/sb5TdP4gqx">discord.gg/sb5TdP4gqx</a>
+  <b>Work with Oblivion</b> → <a href="https://obliviondh.com">obliviondh.com</a> · <a href="mailto:contact@obliviondh.com">contact@obliviondh.com</a>
 </p>
