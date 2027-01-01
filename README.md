@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://obliviondh.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.png"><img src="assets/banner.webp" alt="Ivan Barnola Gasch, Founder &amp; CEO of Oblivion" width="100%"></picture></a>
+  <a href="https://obliviondh.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.png"><img src="assets/banner.webp" alt="Kapteeni Sudenpentu (Ivan Barnola Gasch), Founder &amp; CEO of Oblivion" width="100%"></picture></a>
 </p>
 
 <p align="center">
@@ -14,9 +14,11 @@
   <a href="https://linktr.ee/ivanbg2004"><img src="assets/btn-links.png" width="78" alt="All links"></a>
 </p>
 
-## About
+## Ahoy, I'm Kapteeni Sudenpentu 🐺⚓
 
-I started building in 2015 and soon moved into offensive security. In 2026 I founded **Oblivion** in Barcelona: several projects under one name, with a single accountable owner from the first message to delivery.
+It is Finnish for *Captain Wolf Cub*: a captain in the making, still a sea-wolf cub. Every pier, every wind and every exam brings the cap a little closer. I keep the logbook at [Project SeaWolf](https://sea.obliviondh.com/).
+
+On land I am **Ivan Barnola Gasch**. I started building in 2015 and soon moved into offensive security. In 2026 I founded **Oblivion** in Barcelona: several projects under one name, with a single accountable owner from the first message to delivery.
 
 **What you can ask for today**
 
