@@ -6,10 +6,10 @@
   <a href="https://obliviondh.com"><img src="assets/btn-web.png" width="78" alt="Website"></a>
   <a href="https://discord.gg/sb5TdP4gqx"><img src="assets/btn-discord.png" width="78" alt="Discord"></a>
   <a href="https://www.linkedin.com/in/kapteenisudenpentu/"><img src="assets/btn-linkedin.png" width="78" alt="LinkedIn"></a>
-  <a href="https://www.youtube.com/@ivanbg2004"><img src="assets/btn-youtube.png" width="78" alt="YouTube"></a>
-  <a href="https://www.tiktok.com/@ivanbg_2004"><img src="assets/btn-tiktok.png" width="78" alt="TikTok"></a>
-  <a href="https://www.twitch.tv/ibg_2004"><img src="assets/btn-twitch.png" width="78" alt="Twitch"></a>
-  <a href="https://x.com/ivanbg2004"><img src="assets/btn-x.png" width="78" alt="X"></a>
+  <a href="https://www.youtube.com/@kapteenisudenpentu"><img src="assets/btn-youtube.png" width="78" alt="YouTube"></a>
+  <a href="https://www.tiktok.com/@kapteenisudenpentu"><img src="assets/btn-tiktok.png" width="78" alt="TikTok"></a>
+  <a href="https://www.twitch.tv/kapteenisudenpentu"><img src="assets/btn-twitch.png" width="78" alt="Twitch"></a>
+  <a href="https://x.com/kaptsudenpentu"><img src="assets/btn-x.png" width="78" alt="X"></a>
   <a href="https://www.linkedin.com/newsletters/oblivion-dominio-cibern%C3%A9tico-7405361186059489280/"><img src="assets/btn-newsletter.png" width="78" alt="Newsletter"></a>
   <a href="https://linktr.ee/kapteenisudenpentu"><img src="assets/btn-links.png" width="78" alt="All links"></a>
 </p>
